@@ -66,12 +66,6 @@
     "iter": 210000
   },
   {
-    "id": "demo",
-    "salt": "WaWrNng5wFKy3GRhd9gX8g==",
-    "hash": "Gy5PgctQdta87YQpEY2JF5bth6YdGKBuO2DIXhGHh5Q=",
-    "iter": 210000
-  },
-  {
     "id": "e.dorr",
     "salt": "6H8Fj+vE/hHpWtccj8sinw==",
     "hash": "hUYxQsnXMHBaHiDQ7dDhuWtPOowGkAfcWZFfpbwes+E=",
@@ -90,7 +84,7 @@
     "iter": 210000
   },
   {
-    "id": "f.mandersheid",
+    "id": "f.manderscheid",
     "salt": "+GRIpanOPB07A0yGcMT9EQ==",
     "hash": "sTjNaqPVfAKDgEPE+Pqu89dY0fgHen86qoB3nC+++KY=",
     "iter": 210000
@@ -187,7 +181,7 @@
     "iter": 210000
   },
   {
-    "id": "l.lebfevre",
+    "id": "l.lefebvre",
     "salt": "U92ll9QAd6ccZlvDPQBM0g==",
     "hash": "ufVNDeTjMbTzY5+tejOAsUigS4B5Ezn8pyUJM6uEjKQ=",
     "iter": 210000
