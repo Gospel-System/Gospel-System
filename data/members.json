@@ -66,6 +66,12 @@
     "iter": 210000
   },
   {
+    "id": "d.pialat",
+    "salt": "LwsJgjcSVs/BqDQhuzXwqQ==",
+    "hash": "jTnEDg3HBtqgrPFiQ+Xh4Kn+msePF2f5WdYArZtwPnU=",
+    "iter": 210000
+  },
+  {
     "id": "e.dorr",
     "salt": "6H8Fj+vE/hHpWtccj8sinw==",
     "hash": "hUYxQsnXMHBaHiDQ7dDhuWtPOowGkAfcWZFfpbwes+E=",
