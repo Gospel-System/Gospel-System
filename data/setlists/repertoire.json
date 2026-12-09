@@ -24,7 +24,9 @@
     },
     {
       "name": "Chants de Noel",
-      "songIds": []
+      "songIds": [
+        "glory-glory-hallelujah"
+      ]
     }
   ]
 }
