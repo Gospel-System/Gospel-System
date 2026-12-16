@@ -319,6 +319,12 @@
     "iter": 210000
   },
   {
+    "id": "s.nouvelle",
+    "salt": "YcDaW6lLBjAvr7OqMIlPcg==",
+    "hash": "i7TuiNFtEf/+M0022xf/QDmDKHoT0sv1ZbZoVNiTD+s=",
+    "iter": 210000
+  },
+  {
     "id": "s.salin",
     "salt": "5UOxfgb8p6UhWksvJ3bieQ==",
     "hash": "mm7eI8UdAPLiX1rcIvgVa01R1XXNuG6eHN4FPjzmB9Y=",
